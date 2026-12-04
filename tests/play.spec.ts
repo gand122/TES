@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 test('starts a new game, accepts the main quest and persists progress', async ({ page }) => {
   const pageErrors: string[] = []
   page.on('pageerror', error => pageErrors.push(error.message))
-  await page.goto('/')
+  await page.goto('./')
   await expect(page.getByRole('heading', { name: /the frozen kingdom/i })).toBeVisible()
   await page.getByRole('button', { name: 'New Game' }).click()
   await expect(page.getByRole('meter', { name: 'Health' })).toHaveAttribute('aria-valuenow', '100', { timeout: 30_000 })
@@ -39,7 +39,7 @@ test('starts a new game, accepts the main quest and persists progress', async ({
 })
 
 test('loads the Russian menu and remembers the language', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('./')
   await page.getByRole('button', { name: 'Settings' }).click()
   await page.getByLabel('Language').selectOption('ru')
   await expect(page.getByRole('heading', { name: 'Настройки' })).toBeVisible()
@@ -50,7 +50,7 @@ test('loads the Russian menu and remembers the language', async ({ page }) => {
 test('defeats the Hollow King and turns in the main quest', async ({ page }) => {
   test.setTimeout(180_000)
   await page.setViewportSize({ width: 800, height: 540 })
-  await page.goto('/')
+  await page.goto('./')
   await page.evaluate(() => {
     localStorage.setItem('frozen-kingdom-save', JSON.stringify({
       version: 1, x: 0, z: -85.9, yaw: 0, health: 100, gold: 15, potions: 2, arrows: 15, xp: 0, skill: 0,
