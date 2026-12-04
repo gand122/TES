@@ -37,7 +37,7 @@ npm test
 
 The build produces `dist/` with relative asset paths for GitHub Pages. Chromium playtests use the running development server when it is available. Set `PLAYWRIGHT_CHROMIUM` to an installed Chromium binary to use it for the tests.
 
-The GitHub workflow builds and tests on pull requests and pushes to `main`. To deploy from `main`, set GitHub Pages source to **GitHub Actions** and enable the repository variable `DEPLOY_PAGES=true`.
+The GitHub workflow builds and tests pull requests. Pushes to `main` and manual runs on `main` also deploy to GitHub Pages. In **Settings → Pages**, select **GitHub Actions** as the source, then open the site URL shown there after a successful deployment.
 
 ## Game scope
 
