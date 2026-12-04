@@ -1,0 +1,93 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "The Frozen Kingdom"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Ironblade"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Forged steel",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.65,
+          0.76,
+          0.82,
+          1
+        ],
+        "metallicFactor": 0.42,
+        "roughnessFactor": 0.32
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,TDeJvZzEID4AAAAAAAAAAJzEID6PwvU8TDeJPZzEID4AAAAAAAAAAJzEID6PwvW8j8J1vVK4nj4AAAAAAAAAAFK4nj70/dQ8j8J1PVK4nj4AAAAAAAAAAFK4nj70/dS8pptEvQrXYz8AAAAAAAAAAArXYz/jpZs8pptEPQrXYz8AAAAAAAAAAArXYz/jpZu8bxKDuhSuhz8AAAAAAAAAABSuhz9vEoM6bxKDOhSuhz8AAAAAAAAAABSuhz9vEoO6AAABAAUAAAAFAAQAAQACAAYAAQAGAAUAAgADAAcAAgAHAAYAAwAAAAQAAwAEAAcABAAFAAkABAAJAAgABQAGAAoABQAKAAkABgAHAAsABgALAAoABwAEAAgABwAIAAsACAAJAA0ACAANAAwACQAKAA4ACQAOAA0ACgALAA8ACgAPAA4ACwAIAAwACwAMAA8A",
+      "byteLength": 336
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 192,
+      "byteLength": 144,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 16,
+      "type": "VEC3",
+      "min": [
+        -0.067,
+        0.157,
+        -0.03
+      ],
+      "max": [
+        0.067,
+        1.06,
+        0.03
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    }
+  ]
+}
